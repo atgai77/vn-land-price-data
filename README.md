@@ -1,4 +1,4 @@
-# Kho Dữ liệu Bảng giá đất Việt Nam — ATG.Ai Studio
+# Kho Dữ liệu Bảng giá đất Việt Nam
 
 Kho dữ liệu công khai dùng chung (**1 repo cho tất cả tỉnh thành**) phục vụ nút **"Cập nhật bảng giá"** trên ứng dụng **Trợ Lý BĐS Offline**. Toàn bộ gói dữ liệu đã được nén `gzip` và mã hóa **AES-256-GCM** theo **Quy tắc 6 (SOP v2)**.
 
