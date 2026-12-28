@@ -1,0 +1,33 @@
+{
+  "province_code": "danang",
+  "province_name": "Thành phố Đà Nẵng",
+  "version": "2026.1.0",
+  "effective_year": 2026,
+  "legal_basis": "Nghị quyết số 28/2026/NQ-HĐND ngày 29/5/2026 của HĐND thành phố Đà Nẵng",
+  "updated_at_utc": "2026-12-28T12:43:08.839907+00:00",
+  "counts": {
+    "IA_agricultural_danang": 8,
+    "IB_agricultural_extended": 25,
+    "IIA_urban_detail": 3318,
+    "IIB_urban_wards": 2090,
+    "IIIA_rural_detail": 112,
+    "IIIB_rural_communes": 5673,
+    "VB_industrial_kcn": 24,
+    "VB_industrial_ccn": 105,
+    "total_records": 11355
+  },
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "layout": "nonce_12B || ciphertext || tag_16B",
+    "payload_format": "gzip_json_utf8",
+    "key_id": "atg_land_price_v1"
+  },
+  "file": {
+    "filename": "danang_2026.json.gz.enc",
+    "path": "provinces/danang/danang_2026.json.gz.enc",
+    "size_bytes": 354241,
+    "sha256": "5a58c558e6d3e6bb644527b4303fa54d2e51d9310884f0a24d3a1ba3e474f620",
+    "plain_gz_sha256": "dabde293b2895f5fe583a52cb651cf045b838e559df79ee02821eabd2c51b506"
+  },
+  "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết số 28/2026/NQ-HĐND ngày 29/5/2026 của HĐND thành phố Đà Nẵng và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước."
+}
