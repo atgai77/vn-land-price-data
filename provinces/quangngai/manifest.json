@@ -1,0 +1,31 @@
+{
+  "province_code": "quangngai",
+  "province_name": "Tỉnh Quảng Ngãi",
+  "version": "2026.1.0",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "legal_basis": "Nghị quyết 40/2025/NQ-HĐND ngày 30/12/2025 của HĐND tỉnh Quảng Ngãi",
+  "updated_at_utc": "2026-12-28T14:20:21.798127+00:00",
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 387,
+    "land_prices_detail": 885,
+    "land_prices_rural_summary": 3532,
+    "industrial_prices": 35
+  },
+  "total_records": 4839,
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "layout": "nonce_12B || ciphertext || tag_16B",
+    "payload_format": "gzip_json_utf8",
+    "key_id": "atg_land_price_v1"
+  },
+  "file": {
+    "filename": "quangngai_2026.json.gz.enc",
+    "path": "provinces/quangngai/quangngai_2026.json.gz.enc",
+    "size_bytes": 111400,
+    "sha256": "796d7322ec9695cf4fa98d9d218063066865eed61af290e2d7d6f405d3123b02",
+    "plain_gz_sha256": "78272237878fac13f681bb91067568493be6fa08ce56b3f059bd4261913dd50d"
+  },
+  "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết 40/2025/NQ-HĐND ngày 30/12/2025 của HĐND tỉnh Quảng Ngãi và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước."
+}
