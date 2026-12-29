@@ -1,7 +1,7 @@
 {
   "repo_schema_version": "1.0",
   "repo_name": "vn-land-price-data",
-  "updated_at_utc": "2026-12-29T15:20:38.507184+00:00",
+  "updated_at_utc": "2026-12-29T16:04:23.934184+00:00",
   "encryption_key_id": "atg_land_price_v1",
   "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.",
   "provinces": [
@@ -202,27 +202,27 @@
     {
       "code": "daklak",
       "name": "Tỉnh Đắk Lắk",
-      "version": "2026.1.9",
-      "dataset_version": "2026.1.9",
+      "version": "2026.1.12",
+      "dataset_version": "2026.1.12",
       "effective_year": 2026,
       "effective_date": "01/01/2026",
       "amended_effective_date": "26/05/2026",
-      "total_records": 8165,
+      "total_records": 8722,
       "counts": {
         "agricultural_ia": 0,
-        "agricultural_ib": 2,
+        "agricultural_ib": 512,
         "land_prices_detail": 8159,
         "land_prices_rural_summary": 0,
-        "industrial_prices": 4,
-        "special_land_types": 0
+        "industrial_prices": 40,
+        "special_land_types": 11
       },
       "legal_basis": "Nghị quyết số 19/2025/NQ-HĐND ngày 24/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 04/2026/NQ-HĐND ngày 26/5/2026, hiệu lực 26/5/2026) của HĐND tỉnh Đắk Lắk",
       "manifest_path": "provinces/daklak/manifest.json",
       "data_path": "provinces/daklak/daklak_2026.json.gz.enc",
-      "size_bytes": 400439,
-      "sha256": "80fc7f7a6d1bfad6b9d411d877294c7b6a84bd40841985225bf4b93386dc7a54",
+      "size_bytes": 417853,
+      "sha256": "8485f8da889a26956fc6c43e55fc5e2741414fd65f18f6ecd57825f355530bfc",
       "encryption": "AES-256-GCM",
-      "updated_at_utc": "2026-12-29T15:20:38.507184+00:00"
+      "updated_at_utc": "2026-12-29T16:04:23.934184+00:00"
     }
   ],
   "updated_at": "2026-12-29"

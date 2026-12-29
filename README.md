@@ -1,12 +1,13 @@
 # vn-land-price-data
 
-Kho dữ liệu công khai chứa **bảng giá đất 2026 đã số hóa.
+Kho dữ liệu công khai chứa **bảng giá đất 2026 đã số hóa & mã hóa** (`AES-256-GCM`, `encryption_key_id: atg_land_price_v1`) phục vụ ứng dụng **Trợ Lý BĐS Offline** (`atgai77/Tro-Ly-BDS`).
 
-- **Cập nhật gần nhất:** `2026-12-29` (`v2026.1.9`)
+- **Cập nhật gần nhất:** `2026-12-29` (`v2026.1.12`)
 - **Tổng số tỉnh/thành phố:** **10**
-- **Tổng số bản ghi:** **65,608**
-- **Tổng dung lượng file mã hóa:** **2,288,490 bytes**
+- **Tổng số bản ghi:** **66,165**
+- **Tổng dung lượng file mã hóa:** **2,305,904 bytes**
 - **Đơn vị giá chuẩn:** `1.000 đồng/m2`
+- **Cơ chế mã hóa:** `nonce_12B || ciphertext || tag_16B` trên `gzip(utf8_json)` (khóa riêng lưu tại GitHub Secret `LAND_PRICE_KEY_B64` trong repo private, tuyệt đối không commit lên repo này).
 
 ## Danh mục tỉnh/thành phố
 
@@ -21,7 +22,7 @@ Kho dữ liệu công khai chứa **bảng giá đất 2026 đã số hóa.
 | 7 | `camau` | Tỉnh Cà Mau | `2026.1.6` | 6,435 | 284,916 B | `5668c3cfd7f6...` | Nghị quyết số 16/2025/NQ-HĐND ngày 09/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 16/2026/NQ-HĐND ngày 14/05/2026, hiệu lực 15/05/2026) của HĐND tỉnh Cà Mau |
 | 8 | `caobang` | Tỉnh Cao Bằng | `2026.1.7` | 2,244 | 98,371 B | `9f67d3e6392c...` | Nghị quyết số 34/2025/NQ-HĐND ngày 31/12/2025 của Hội đồng nhân dân tỉnh Cao Bằng |
 | 9 | `cantho` | Thành phố Cần Thơ | `2026.1.8` | 4,451 | 140,215 B | `0e7483e111e2...` | Nghị quyết số 41/2025/NQ-HĐND ngày 31/12/2025 của Hội đồng nhân dân Thành phố Cần Thơ |
-| 10 | `daklak` | Tỉnh Đắk Lắk | `2026.1.9` | 8,165 | 400,439 B | `80fc7f7a6d1b...` | Nghị quyết số 19/2025/NQ-HĐND ngày 24/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 04/2026/NQ-HĐND ngày 26/5/2026, hiệu lực 26/5/2026) của HĐND tỉnh Đắk Lắk |
+| 10 | `daklak` | Tỉnh Đắk Lắk | `2026.1.12` | 8,722 | 417,853 B | `8485f8da889a...` | Nghị quyết số 19/2025/NQ-HĐND ngày 24/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 04/2026/NQ-HĐND ngày 26/5/2026, hiệu lực 26/5/2026) của HĐND tỉnh Đắk Lắk |
 
 ## Tuyên bố miễn trừ trách nhiệm
 
