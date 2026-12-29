@@ -1,6 +1,7 @@
+[README.md](https://github.com/user-attachments/files/36966768/README.md)
 # vn-land-price-data (ATG.Ai Studio)
 
-Kho dữ liệu bảng giá đất Việt Nam 2026 đã mã hóa.
+Kho dữ liệu bảng giá đất Việt Nam 2026 đã mã hóa (`AES-256-GCM`, `encryption_key_id: atg_land_price_v1`) dùng chung cho **Trợ Lý BĐS Offline**.
 
 - **Tổng số tỉnh/thành:** 5 (`danang`, `quangngai`, `hanoi`, `hcm`, `angiang`)
 - **Tổng số bản ghi:** 37,271
@@ -14,4 +15,4 @@ Kho dữ liệu bảng giá đất Việt Nam 2026 đã mã hóa.
 | `hcm` | Thành phố Hồ Chí Minh | `2026.1.3` | 11,165 | 357,367 B | NQ 87/2025/NQ-HĐND (26/12/2025) |
 | `angiang` | Tỉnh An Giang | `2026.1.4` | 7,657 | 251,811 B | NQ 16/2025/NQ-HĐND (30/12/2025) |
 
-> Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.
+> Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.
