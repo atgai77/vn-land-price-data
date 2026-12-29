@@ -1,0 +1,24 @@
+{
+  "code": "bacninh",
+  "name": "Tỉnh Bắc Ninh",
+  "version": "2026.1.5",
+  "dataset_version": "2026.1.5",
+  "effective_year": 2026,
+  "effective_date": "12/08/2026",
+  "total_records": 7042,
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 11,
+    "land_prices_detail": 6959,
+    "land_prices_rural_summary": 66,
+    "industrial_prices": 6,
+    "special_land_types": 0
+  },
+  "legal_basis": "Nghị quyết số 128/2025/NQ-HĐND ngày 26/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 34/2026/NQ-HĐND ngày 12/8/2026) của HĐND tỉnh Bắc Ninh",
+  "data_file": "bacninh_2026.json.gz.enc",
+  "size_bytes": 193975,
+  "sha256": "45d41317cc64816437239d1e1c1efc3cf998dd3deec2310eefc16c3ddd531552",
+  "encryption": "AES-256-GCM",
+  "encryption_key_id": "atg_land_price_v1",
+  "updated_at_utc": "2026-12-29T11:46:00.248916+00:00"
+}
