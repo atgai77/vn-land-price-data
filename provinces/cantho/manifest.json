@@ -1,0 +1,25 @@
+{
+  "province_code": "cantho",
+  "province_name": "Thành phố Cần Thơ",
+  "version": "2026.1.8",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "legal_basis": "Nghị quyết số 41/2025/NQ-HĐND ngày 31/12/2025 của Hội đồng nhân dân Thành phố Cần Thơ",
+  "unit": "1.000 đồng/m2",
+  "encryption": "AES-256-GCM",
+  "encryption_key_id": "atg_land_price_v1",
+  "data_file": "cantho_2026.json.gz.enc",
+  "size_bytes": 140215,
+  "sha256": "0e7483e111e22b51fe9e57d3a8a8201fee4684dbce9c348c6bf706e10c078368",
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 208,
+    "land_prices_detail": 4214,
+    "land_prices_rural_summary": 0,
+    "industrial_prices": 21,
+    "special_land_types": 8
+  },
+  "total_records": 4451,
+  "wards_communes_covered": 103,
+  "updated_at_utc": "2026-12-29T14:19:02.602804+00:00"
+}
