@@ -1,7 +1,7 @@
 {
   "repo_schema_version": "1.0",
   "repo_name": "vn-land-price-data",
-  "updated_at_utc": "2026-12-29T11:46:00.248916+00:00",
+  "updated_at_utc": "2026-12-29T12:59:52.120325+00:00",
   "encryption_key_id": "atg_land_price_v1",
   "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.",
   "provinces": [
@@ -126,6 +126,30 @@
       "sha256": "45d41317cc64816437239d1e1c1efc3cf998dd3deec2310eefc16c3ddd531552",
       "encryption": "AES-256-GCM",
       "updated_at_utc": "2026-12-29T11:46:00.248916+00:00"
+    },
+    {
+      "code": "camau",
+      "name": "Tỉnh Cà Mau",
+      "version": "2026.1.6",
+      "dataset_version": "2026.1.6",
+      "effective_year": 2026,
+      "effective_date": "15/05/2026",
+      "total_records": 6435,
+      "counts": {
+        "agricultural_ia": 0,
+        "agricultural_ib": 14,
+        "land_prices_detail": 6421,
+        "land_prices_rural_summary": 0,
+        "industrial_prices": 0,
+        "special_land_types": 0
+      },
+      "legal_basis": "Nghị quyết số 16/2025/NQ-HĐND ngày 09/12/2025 (sửa đổi, bổ sung bởi Nghị quyết số 16/2026/NQ-HĐND ngày 14/05/2026, hiệu lực 15/05/2026) của HĐND tỉnh Cà Mau",
+      "manifest_path": "provinces/camau/manifest.json",
+      "data_path": "provinces/camau/camau_2026.json.gz.enc",
+      "size_bytes": 284916,
+      "sha256": "5668c3cfd7f638ef2e87dda07dd89d61b9b6e41a247110905013935ccaf562bc",
+      "encryption": "AES-256-GCM",
+      "updated_at_utc": "2026-12-29T12:59:52.120325+00:00"
     }
   ],
   "updated_at": "2026-12-29"
