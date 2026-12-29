@@ -1,7 +1,7 @@
 {
   "repo_schema_version": "1.0",
   "repo_name": "vn-land-price-data",
-  "updated_at_utc": "2026-12-29T07:11:54.624582+00:00",
+  "updated_at_utc": "2026-12-29T07:32:12.334147+00:00",
   "encryption_key_id": "atg_land_price_v1",
   "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.",
   "provinces": [
@@ -36,16 +36,26 @@
     {
       "code": "hanoi",
       "name": "Thành phố Hà Nội",
-      "version": "2026.1.0",
+      "version": "2026.1.2",
       "effective_year": 2026,
-      "total_records": 2532,
-      "legal_basis": "Bảng giá đất lần đầu áp dụng từ 01/01/2026 (Dự thảo Nghị quyết HĐND TP Hà Nội 17 khu vực + PL18 nông nghiệp, bản 19/11/2025)",
+      "total_records": 2228,
+      "legal_basis": "Nghị quyết số 52/2025/NQ-HĐND ngày 26/11/2025 của HĐND thành phố Hà Nội",
       "manifest_path": "provinces/hanoi/manifest.json",
       "data_path": "provinces/hanoi/hanoi_2026.json.gz.enc",
-      "size_bytes": 103556,
-      "sha256": "a6f4c6370e18f389492a2aaf41d38130985bb56f997b081f62c142ad1f4b31cb",
+      "size_bytes": 96038,
+      "sha256": "20c4714a8e78578b26acd45c0d3b68b79fa7ddc42561ccd962afa9d2592f2924",
       "encryption": "AES-256-GCM",
-      "updated_at_utc": "2026-12-29T07:11:54.624582+00:00"
+      "updated_at_utc": "2026-12-29T07:32:12.334147+00:00",
+      "dataset_version": "2026.1.2",
+      "counts": {
+        "agricultural_ia": 0,
+        "agricultural_ib": 20,
+        "land_prices_detail": 2163,
+        "land_prices_rural_summary": 39,
+        "industrial_prices": 6
+      },
+      "effective_date": "01/01/2026"
     }
-  ]
+  ],
+  "updated_at": "2026-12-29"
 }
