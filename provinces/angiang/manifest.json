@@ -1,0 +1,32 @@
+{
+  "code": "angiang",
+  "name": "Tỉnh An Giang",
+  "version": "2026.1.4",
+  "dataset_version": "2026.1.4",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "legal_basis": "Nghị quyết số 16/2025/NQ-HĐND ngày 30/12/2025 của HĐND tỉnh An Giang",
+  "signed_by": "Nguyễn Thanh Nhàn (Chủ tịch HĐND tỉnh An Giang)",
+  "encryption": "AES-256-GCM",
+  "encryption_key_id": "atg_land_price_v1",
+  "data_file": "angiang_2026.json.gz.enc",
+  "size_bytes": 251811,
+  "sha256": "b576cfb5e4121124881bd68d4e4ce4fc3b542a08696a49d59471f5f7a4c6385d",
+  "total_records": 7657,
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 1077,
+    "land_prices_detail": 6560,
+    "land_prices_rural_summary": 0,
+    "industrial_prices": 17,
+    "special_land_types": 3
+  },
+  "appendices_covered": 103,
+  "updated_at_utc": "2026-12-29T09:19:47.641151+00:00",
+  "qa_notes": [
+    "103/103 Phụ lục (PL 01–102 xã/phường/đặc khu + PL 103 khoáng sản/VLXD/gốm) đầy đủ 0 thiếu phụ lục.",
+    "Áp dụng công thức 70% lũy tiến (Điều 5) cho VT2–VT4 và tỷ lệ TMDV 70% / SXKD 60% (Điều 9) ở mục A.",
+    "Riêng 9 đoạn bãi biển Đặc khu Phú Quốc (PL 15 mục C) giữ nguyên 100% giá niêm yết gốc VT1–VT3 cho từng loại đất.",
+    "Giữ nguyên các lỗi đánh số/lặp STT hoặc dòng để trống trong bản PDF gốc của HĐND tỉnh An Giang."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "code": "hcm",
+  "name": "Thành phố Hồ Chí Minh",
+  "version": "2026.1.3",
+  "dataset_version": "2026.1.3",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "legal_basis": "Nghị quyết số 87/2025/NQ-HĐND ngày 26/12/2025 của HĐND Thành phố Hồ Chí Minh",
+  "signed_by": "Võ Văn Minh (Chủ tịch HĐND TP.HCM)",
+  "encryption": "AES-256-GCM",
+  "encryption_key_id": "atg_land_price_v1",
+  "data_path": "provinces/hcm/hcm_2026.json.gz.enc",
+  "size_bytes": 357367,
+  "sha256": "0b97897a456b6b8da5e7a85c02ece8a37785612ed71699e244f42b98485a43f5",
+  "total_records": 11165,
+  "wards_covered": 168,
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 9,
+    "land_prices_detail": 11121,
+    "land_prices_rural_summary": 0,
+    "industrial_prices": 35
+  },
+  "appendix_breakdown": {
+    "Phụ lục II": 5620,
+    "Phụ lục III": 3634,
+    "Phụ lục IV": 1867
+  },
+  "qa_notes": [
+    "Giữ nguyên số liệu gốc theo 20 file PDF chính thức (665 trang) của NQ 87/2025/NQ-HĐND.",
+    "4 dòng có giá TMDV/SXKD cao hơn Đất ở trong bản gốc PDF (Phường Tân Sơn Hòa: ĐỐNG ĐA; Phường Tân Hòa: DUY TÂN; Phường Tân Bình: BÀU CÁT 4; Phường Vĩnh Tân: TÂN BÌNH 58 SXKD=28.000/Đất ở=7.000).",
+    "1 lỗi chính tả tiêu đề trong PDF gốc trang-9.pdf p8 ('BẢNG GIÁ ĐẤT XÃ PHÚ BÌNH MỸ') đã ánh xạ về 'Xã Bình Mỹ' theo Điều 3 & danh mục STT 96.",
+    "5 lỗi font CMap ký tự 'ǵ' (U+01F5) trong vector text PDF gốc (4 dòng 'Kǵ ĐỒNG' tại Phường Tân Hiệp và 1 dòng 'CỐNG ÔNG HUǵNH' tại Xã Thường Tân)."
+  ],
+  "updated_at_utc": "2026-12-29T08:54:26.902089+00:00"
+}
