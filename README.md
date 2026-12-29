@@ -1,5 +1,6 @@
+# vn-land-price-data (ATG.Ai Studio)
 
-Kho dữ liệu bảng giá đất Việt Nam 2026.
+Kho dữ liệu bảng giá đất Việt Nam 2026 đã mã hóa (`AES-256-GCM`, `encryption_key_id: atg_land_price_v1`) dùng chung cho **Trợ Lý BĐS Offline**.
 
 - **Tổng số tỉnh/thành:** 5 (`danang`, `quangngai`, `hanoi`, `hcm`, `angiang`)
 - **Tổng số bản ghi:** 37,271

@@ -1,0 +1,26 @@
+{
+  "province_code": "caobang",
+  "province_name": "Tỉnh Cao Bằng",
+  "version": "2026.1.7",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "unit": "1.000 đồng/m2",
+  "legal_basis": "Nghị quyết số 34/2025/NQ-HĐND ngày 31/12/2025 của Hội đồng nhân dân tỉnh Cao Bằng",
+  "wards_communes_covered": 56,
+  "wards_communes_expected": 56,
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 336,
+    "land_prices_detail": 1908,
+    "land_prices_rural_summary": 0,
+    "industrial_prices": 0,
+    "special_land_types": 0
+  },
+  "total_records": 2244,
+  "data_file": "caobang_2026.json.gz.enc",
+  "size_bytes": 98371,
+  "sha256": "9f67d3e6392ca25925589808db32d2ac94085b3b7fbbb19e3940f94e45a38dd1",
+  "encryption": "AES-256-GCM",
+  "encryption_key_id": "atg_land_price_v1",
+  "updated_at_utc": "2026-12-29T13:16:50.601718+00:00"
+}

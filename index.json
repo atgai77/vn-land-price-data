@@ -1,7 +1,7 @@
 {
   "repo_schema_version": "1.0",
   "repo_name": "vn-land-price-data",
-  "updated_at_utc": "2026-12-29T12:59:52.120325+00:00",
+  "updated_at_utc": "2026-12-29T13:16:50.601718+00:00",
   "encryption_key_id": "atg_land_price_v1",
   "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.",
   "provinces": [
@@ -150,6 +150,30 @@
       "sha256": "5668c3cfd7f638ef2e87dda07dd89d61b9b6e41a247110905013935ccaf562bc",
       "encryption": "AES-256-GCM",
       "updated_at_utc": "2026-12-29T12:59:52.120325+00:00"
+    },
+    {
+      "code": "caobang",
+      "name": "Tỉnh Cao Bằng",
+      "version": "2026.1.7",
+      "dataset_version": "2026.1.7",
+      "effective_year": 2026,
+      "effective_date": "01/01/2026",
+      "total_records": 2244,
+      "counts": {
+        "agricultural_ia": 0,
+        "agricultural_ib": 336,
+        "land_prices_detail": 1908,
+        "land_prices_rural_summary": 0,
+        "industrial_prices": 0,
+        "special_land_types": 0
+      },
+      "legal_basis": "Nghị quyết số 34/2025/NQ-HĐND ngày 31/12/2025 của Hội đồng nhân dân tỉnh Cao Bằng",
+      "manifest_path": "provinces/caobang/manifest.json",
+      "data_path": "provinces/caobang/caobang_2026.json.gz.enc",
+      "size_bytes": 98371,
+      "sha256": "9f67d3e6392ca25925589808db32d2ac94085b3b7fbbb19e3940f94e45a38dd1",
+      "encryption": "AES-256-GCM",
+      "updated_at_utc": "2026-12-29T13:16:50.601718+00:00"
     }
   ],
   "updated_at": "2026-12-29"
