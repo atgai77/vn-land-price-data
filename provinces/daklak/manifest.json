@@ -1,7 +1,7 @@
 {
   "province_code": "daklak",
   "province_name": "Tỉnh Đắk Lắk",
-  "version": "2026.1.12",
+  "version": "2026.1.13",
   "effective_year": 2026,
   "effective_date": "01/01/2026",
   "amended_effective_date": "26/05/2026",
@@ -10,8 +10,8 @@
   "encryption": "AES-256-GCM",
   "encryption_key_id": "atg_land_price_v1",
   "data_file": "daklak_2026.json.gz.enc",
-  "size_bytes": 417853,
-  "sha256": "8485f8da889a26956fc6c43e55fc5e2741414fd65f18f6ecd57825f355530bfc",
+  "size_bytes": 466580,
+  "sha256": "f1e42c2bd3b85729aa85762df3e33abbfd8de182a7c4e0a1eb08ddbac66c56e9",
   "counts": {
     "agricultural_ia": 0,
     "agricultural_ib": 512,
@@ -21,6 +21,7 @@
     "special_land_types": 11
   },
   "total_records": 8722,
+  "location_position_rules_count": 791,
   "wards_communes_covered": 102,
-  "updated_at_utc": "2026-12-29T16:04:23.934184+00:00"
+  "updated_at_utc": "2026-12-29T16:30:19.478264+00:00"
 }
