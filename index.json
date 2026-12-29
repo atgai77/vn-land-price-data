@@ -1,7 +1,7 @@
 {
   "repo_schema_version": "1.0",
   "repo_name": "vn-land-price-data",
-  "updated_at_utc": "2026-12-28T14:20:21.798127+00:00",
+  "updated_at_utc": "2026-12-29T05:20:24.433121+00:00",
   "encryption_key_id": "atg_land_price_v1",
   "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND từng tỉnh/thành phố và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước.",
   "provinces": [
@@ -22,16 +22,16 @@
     {
       "code": "quangngai",
       "name": "Tỉnh Quảng Ngãi",
-      "version": "2026.1.0",
+      "version": "2026.1.1",
       "effective_year": 2026,
-      "total_records": 4839,
+      "total_records": 4866,
       "legal_basis": "Nghị quyết 40/2025/NQ-HĐND ngày 30/12/2025 của HĐND tỉnh Quảng Ngãi",
       "manifest_path": "provinces/quangngai/manifest.json",
       "data_path": "provinces/quangngai/quangngai_2026.json.gz.enc",
-      "size_bytes": 111400,
-      "sha256": "796d7322ec9695cf4fa98d9d218063066865eed61af290e2d7d6f405d3123b02",
+      "size_bytes": 111117,
+      "sha256": "4bae4b9508c9c1e113d3c6b11f78cd18a95521e49b98bbe37345afd1d430c0cf",
       "encryption": "AES-256-GCM",
-      "updated_at_utc": "2026-12-28T14:20:21.798127+00:00"
+      "updated_at_utc": "2026-12-29T05:20:24.433121+00:00"
     }
   ]
 }
