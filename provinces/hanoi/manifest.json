@@ -1,0 +1,31 @@
+{
+  "province_code": "hanoi",
+  "province_name": "Thành phố Hà Nội",
+  "version": "2026.1.0",
+  "effective_year": 2026,
+  "effective_date": "01/01/2026",
+  "legal_basis": "Bảng giá đất lần đầu áp dụng từ 01/01/2026 (Dự thảo Nghị quyết HĐND TP Hà Nội 17 khu vực + PL18 nông nghiệp, bản 19/11/2025)",
+  "updated_at_utc": "2026-12-29T07:11:54.624582+00:00",
+  "counts": {
+    "agricultural_ia": 0,
+    "agricultural_ib": 95,
+    "land_prices_detail": 2403,
+    "land_prices_rural_summary": 28,
+    "industrial_prices": 6
+  },
+  "total_records": 2532,
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "layout": "nonce_12B || ciphertext || tag_16B",
+    "payload_format": "gzip_json_utf8",
+    "key_id": "atg_land_price_v1"
+  },
+  "file": {
+    "filename": "hanoi_2026.json.gz.enc",
+    "path": "provinces/hanoi/hanoi_2026.json.gz.enc",
+    "size_bytes": 103556,
+    "sha256": "a6f4c6370e18f389492a2aaf41d38130985bb56f997b081f62c142ad1f4b31cb",
+    "plain_gz_sha256": "656adf6ad38967b2a63a6efc051c03923dec3df471e30f081df0b7d940710f9f"
+  },
+  "disclaimer": "Dữ liệu bảng giá đất được số hóa phục vụ mục đích tra cứu, tính thuế tham khảo nhanh trên ứng dụng Trợ Lý BĐS Offline. Giá trị pháp lý chính thức căn cứ theo bản gốc Nghị quyết của HĐND TP Hà Nội khi ban hành chính thức và các văn bản sửa đổi, bổ sung (nếu có) của cơ quan nhà nước có thẩm quyền. Ứng dụng và kho dữ liệu không đại diện cho cơ quan nhà nước."
+}
