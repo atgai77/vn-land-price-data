@@ -1,13 +1,12 @@
 # vn-land-price-data
 
-Kho dữ liệu công khai chứa **bảng giá đất 2026 đã số hóa & mã hóa** (`AES-256-GCM`, `encryption_key_id: atg_land_price_v1`) phục vụ ứng dụng **Trợ Lý BĐS Offline** (`atgai77/Tro-Ly-BDS`).
+Kho dữ liệu công khai chứa **bảng giá đất 2026 đã số hóa.
 
 - **Cập nhật gần nhất:** `2026-12-29` (`v2026.1.9`)
 - **Tổng số tỉnh/thành phố:** **10**
 - **Tổng số bản ghi:** **65,608**
 - **Tổng dung lượng file mã hóa:** **2,288,490 bytes**
 - **Đơn vị giá chuẩn:** `1.000 đồng/m2`
-- **Cơ chế mã hóa:** `nonce_12B || ciphertext || tag_16B` trên `gzip(utf8_json)` (khóa riêng lưu tại GitHub Secret `LAND_PRICE_KEY_B64` trong repo private, tuyệt đối không commit lên repo này).
 
 ## Danh mục tỉnh/thành phố
 
